@@ -7,37 +7,37 @@
 ## Pages
 
 ### בית
-https://-42d8c26b.zappy5.app
+https://example.com
 מחפשים פיצה אחרת? בשוריק פיצה תמצאו שילובים מטורפים כמו חציל עם אננס, פולנטה ודבש. בואו לטעום פיצה עם אופי וחוצפה — כזו שעוד לא פגשתם.
 
 ### תפריט
-https://-42d8c26b.zappy5.app/menu
+https://example.com/menu
 ממרגריטה קלאסית ועד ממלכת שוריק עם חציל ואננס — התפריט שלנו מלא בהפתעות טעימות. היכנסו לראות איזה טירוף מחכה לכם היום.
 
 ### הסיפור שלנו
-https://-42d8c26b.zappy5.app/story
+https://example.com/story
 שוריק פיצה נולדה מאהבה לאוכל עם אופי. הסיפור שלנו מלא בתעוזה, טעמים נועזים והמון כיף. קראו איך הפכנו פיצה לחוויה בלתי נשכחת.
 
 ### צור קשר
-https://-42d8c26b.zappy5.app/contact
+https://example.com/contact
 רעבים לפיצה משוגעת? צרו קשר להזמנות, אירועים או סתם להגיד היי. אנחנו זמינים בוואטסאפ וברשתות החברתיות — בואו נדבר ונתאים לכם את הפיצה המושלמת.
 
 ### תודה - שוריק פיצה
-https://-42d8c26b.zappy5.app/thank-you
+https://example.com/thank-you
 שוריק פיצה - תודה - שוריק פיצה
 
 ## Legal & Policy
 
 ### Privacy Policy
-https://-42d8c26b.zappy5.app/privacy
+https://example.com/privacy
 Information about how user data is collected, stored, and protected.
 
 ### Terms & Conditions
-https://-42d8c26b.zappy5.app/terms
+https://example.com/terms
 Legal terms describing service usage, rights, and policies.
 
 ### Accessibility Statement
-https://-42d8c26b.zappy5.app/accessibility
+https://example.com/accessibility
 Information about WCAG compliance and accessibility features.
 
 ---
@@ -47,8 +47,8 @@ Information about WCAG compliance and accessibility features.
 - (No contact details configured yet.)
 
 ### Contact form
-- URL: https://-42d8c26b.zappy5.app/contact
-- Endpoint: https://-42d8c26b.zappy5.app/api/email/contact-form
+- URL: https://example.com/contact
+- Endpoint: https://example.com/api/email/contact-form
 - Method: POST
 - Content-Type: application/json
 - Fields:
@@ -83,6 +83,6 @@ Restaurant
 
 # Machine-readable feeds
 
-- Sitemap (XML): https://-42d8c26b.zappy5.app/sitemap.xml
-- Robots: https://-42d8c26b.zappy5.app/robots.txt
-- Flattened page text (for LLMs): https://-42d8c26b.zappy5.app/llms-full.txt
+- Sitemap (XML): https://example.com/sitemap.xml
+- Robots: https://example.com/robots.txt
+- Flattened page text (for LLMs): https://example.com/llms-full.txt
