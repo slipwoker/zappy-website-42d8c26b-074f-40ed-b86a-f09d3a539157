@@ -7,37 +7,37 @@
 ## Pages
 
 ### בית
-https://example.com
+https://shurik-pizza.zappy5.app
 מחפשים פיצה אחרת? בשוריק פיצה תמצאו שילובים מטורפים כמו חציל עם אננס, פולנטה ודבש. בואו לטעום פיצה עם אופי וחוצפה — כזו שעוד לא פגשתם.
 
 ### תפריט
-https://example.com/menu
+https://shurik-pizza.zappy5.app/menu
 ממרגריטה קלאסית ועד ממלכת שוריק עם חציל ואננס — התפריט שלנו מלא בהפתעות טעימות. היכנסו לראות איזה טירוף מחכה לכם היום.
 
 ### הסיפור שלנו
-https://example.com/story
+https://shurik-pizza.zappy5.app/story
 שוריק פיצה נולדה מאהבה לאוכל עם אופי. הסיפור שלנו מלא בתעוזה, טעמים נועזים והמון כיף. קראו איך הפכנו פיצה לחוויה בלתי נשכחת.
 
 ### צור קשר
-https://example.com/contact
+https://shurik-pizza.zappy5.app/contact
 רעבים לפיצה משוגעת? צרו קשר להזמנות, אירועים או סתם להגיד היי. אנחנו זמינים בוואטסאפ וברשתות החברתיות — בואו נדבר ונתאים לכם את הפיצה המושלמת.
 
 ### תודה - שוריק פיצה
-https://example.com/thank-you
+https://shurik-pizza.zappy5.app/thank-you
 שוריק פיצה - תודה - שוריק פיצה
 
 ## Legal & Policy
 
 ### Privacy Policy
-https://example.com/privacy
+https://shurik-pizza.zappy5.app/privacy
 Information about how user data is collected, stored, and protected.
 
 ### Terms & Conditions
-https://example.com/terms
+https://shurik-pizza.zappy5.app/terms
 Legal terms describing service usage, rights, and policies.
 
 ### Accessibility Statement
-https://example.com/accessibility
+https://shurik-pizza.zappy5.app/accessibility
 Information about WCAG compliance and accessibility features.
 
 ---
@@ -47,8 +47,8 @@ Information about WCAG compliance and accessibility features.
 - (No contact details configured yet.)
 
 ### Contact form
-- URL: https://example.com/contact
-- Endpoint: https://example.com/api/email/contact-form
+- URL: https://shurik-pizza.zappy5.app/contact
+- Endpoint: https://shurik-pizza.zappy5.app/api/email/contact-form
 - Method: POST
 - Content-Type: application/json
 - Fields:
@@ -83,6 +83,6 @@ Restaurant
 
 # Machine-readable feeds
 
-- Sitemap (XML): https://example.com/sitemap.xml
-- Robots: https://example.com/robots.txt
-- Flattened page text (for LLMs): https://example.com/llms-full.txt
+- Sitemap (XML): https://shurik-pizza.zappy5.app/sitemap.xml
+- Robots: https://shurik-pizza.zappy5.app/robots.txt
+- Flattened page text (for LLMs): https://shurik-pizza.zappy5.app/llms-full.txt

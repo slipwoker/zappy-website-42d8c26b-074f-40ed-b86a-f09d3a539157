@@ -2,13 +2,13 @@
 
 Shorik Pizza is a casual, personality-driven pizzeria with a bold and fun identity. The menu features creative and unconventional pizza combinations — from a classic margherita to adventurous toppings like polenta with honey and cumin oil, eggplant with pineapple ('The Kingdom of Shorik'), and colorful bell peppers. The brand has a street-food energy with a strong social media presence on TikTok, aiming to attract a young and food-curious audience.
 
-Source: https://example.com
+Source: https://shurik-pizza.zappy5.app
 
 ---
 
 ## פיצה משוגעת עם טופינגס מפתיעים — שוריק פיצה
 
-URL: https://example.com
+URL: https://shurik-pizza.zappy5.app
 Description: מחפשים פיצה אחרת? בשוריק פיצה תמצאו שילובים מטורפים כמו חציל עם אננס, פולנטה ודבש. בואו לטעום פיצה עם אופי וחוצפה — כזו שעוד לא פגשתם.
 
 פיצה משוגעת עם טופינגס מפתיעים — שוריק פיצה
@@ -445,7 +445,7 @@ Description: מחפשים פיצה אחרת? בשוריק פיצה תמצאו ש
 
 ## גלו תפריט פיצות בלי חוקים — שוריק פיצה
 
-URL: https://example.com/menu
+URL: https://shurik-pizza.zappy5.app/menu
 Description: ממרגריטה קלאסית ועד ממלכת שוריק עם חציל ואננס — התפריט שלנו מלא בהפתעות טעימות. היכנסו לראות איזה טירוף מחכה לכם היום.
 
 גלו תפריט פיצות בלי חוקים — שוריק פיצה
@@ -785,7 +785,7 @@ Description: ממרגריטה קלאסית ועד ממלכת שוריק עם ח�
 
 ## הכירו את הטירוף מאחורי הפיצה — שוריק פיצה
 
-URL: https://example.com/story
+URL: https://shurik-pizza.zappy5.app/story
 Description: שוריק פיצה נולדה מאהבה לאוכל עם אופי. הסיפור שלנו מלא בתעוזה, טעמים נועזים והמון כיף. קראו איך הפכנו פיצה לחוויה בלתי נשכחת.
 
 הכירו את הטירוף מאחורי הפיצה — שוריק פיצה
@@ -1181,7 +1181,7 @@ Description: שוריק פיצה נולדה מאהבה לאוכל עם אופי.
 
 ## דברו איתנו והזמינו פיצה עכשיו — שוריק פיצה
 
-URL: https://example.com/contact
+URL: https://shurik-pizza.zappy5.app/contact
 Description: רעבים לפיצה משוגעת? צרו קשר להזמנות, אירועים או סתם להגיד היי. אנחנו זמינים בוואטסאפ וברשתות החברתיות — בואו נדבר ונתאים לכם את הפיצה המושלמת.
 
 דברו איתנו והזמינו פיצה עכשיו — שוריק פיצה
@@ -1504,7 +1504,7 @@ Description: רעבים לפיצה משוגעת? צרו קשר להזמנות, �
 
 ## מדיניות פרטיות
 
-URL: https://example.com/privacy
+URL: https://shurik-pizza.zappy5.app/privacy
 Description: מדיניות הפרטיות שלנו - כיצד אנו אוספים, משתמשים ומגנים על המידע שלכם
 
 מדיניות פרטיות
@@ -1754,7 +1754,7 @@ Description: מדיניות הפרטיות שלנו - כיצד אנו אוספי
 
 ## הצהרת נגישות
 
-URL: https://example.com/accessibility
+URL: https://shurik-pizza.zappy5.app/accessibility
 Description: הצהרת הנגישות שלנו - מחויבותנו לנגישות דיגיטלית
 
 הצהרת נגישות
@@ -2013,7 +2013,7 @@ Description: הצהרת הנגישות שלנו - מחויבותנו לנגיש�
 
 ## תנאי שימוש
 
-URL: https://example.com/terms
+URL: https://shurik-pizza.zappy5.app/terms
 Description: תנאי השימוש באתר - הזכויות והחובות של המשתמשים
 
 תנאי שימוש
@@ -2291,7 +2291,7 @@ Description: תנאי השימוש באתר - הזכויות והחובות של
 
 ## תודה - שוריק פיצה
 
-URL: https://example.com/thank-you
+URL: https://shurik-pizza.zappy5.app/thank-you
 Description: שוריק פיצה - תודה - שוריק פיצה
 
 תודה - שוריק פיצה
