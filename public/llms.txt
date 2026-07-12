@@ -1,0 +1,88 @@
+# שוריק פיצה — Generative Engine Optimization Map
+
+> Shorik Pizza is a casual, personality-driven pizzeria with a bold and fun identity. The menu features creative and unconventional pizza combinations — from a classic margherita to adventurous toppings like polenta with honey and cumin oil, eggplant with pineapple ('The Kingdom of Shorik'), and colorful bell peppers. The brand has a street-food energy with a strong social media presence on TikTok, aiming to attract a young and food-curious audience.
+
+---
+
+## Pages
+
+### בית
+https://-42d8c26b.zappy5.app
+מחפשים פיצה אחרת? בשוריק פיצה תמצאו שילובים מטורפים כמו חציל עם אננס, פולנטה ודבש. בואו לטעום פיצה עם אופי וחוצפה — כזו שעוד לא פגשתם.
+
+### תפריט
+https://-42d8c26b.zappy5.app/menu
+ממרגריטה קלאסית ועד ממלכת שוריק עם חציל ואננס — התפריט שלנו מלא בהפתעות טעימות. היכנסו לראות איזה טירוף מחכה לכם היום.
+
+### הסיפור שלנו
+https://-42d8c26b.zappy5.app/story
+שוריק פיצה נולדה מאהבה לאוכל עם אופי. הסיפור שלנו מלא בתעוזה, טעמים נועזים והמון כיף. קראו איך הפכנו פיצה לחוויה בלתי נשכחת.
+
+### צור קשר
+https://-42d8c26b.zappy5.app/contact
+רעבים לפיצה משוגעת? צרו קשר להזמנות, אירועים או סתם להגיד היי. אנחנו זמינים בוואטסאפ וברשתות החברתיות — בואו נדבר ונתאים לכם את הפיצה המושלמת.
+
+### תודה - שוריק פיצה
+https://-42d8c26b.zappy5.app/thank-you
+שוריק פיצה - תודה - שוריק פיצה
+
+## Legal & Policy
+
+### Privacy Policy
+https://-42d8c26b.zappy5.app/privacy
+Information about how user data is collected, stored, and protected.
+
+### Terms & Conditions
+https://-42d8c26b.zappy5.app/terms
+Legal terms describing service usage, rights, and policies.
+
+### Accessibility Statement
+https://-42d8c26b.zappy5.app/accessibility
+Information about WCAG compliance and accessibility features.
+
+---
+
+## How to Contact Us
+
+- (No contact details configured yet.)
+
+### Contact form
+- URL: https://-42d8c26b.zappy5.app/contact
+- Endpoint: https://-42d8c26b.zappy5.app/api/email/contact-form
+- Method: POST
+- Content-Type: application/json
+- Fields:
+  - `name` (text)
+  - `email` (email)
+  - `phone` (tel)
+  - `message` (textarea)
+  - `privacy_consent` (checkbox)
+
+---
+
+# Business Context (for LLM understanding)
+
+## About שוריק פיצה
+Shorik Pizza is a casual, personality-driven pizzeria with a bold and fun identity. The menu features creative and unconventional pizza combinations — from a classic margherita to adventurous toppings like polenta with honey and cumin oil, eggplant with pineapple ('The Kingdom of Shorik'), and colorful bell peppers. The brand has a street-food energy with a strong social media presence on TikTok, aiming to attract a young and food-curious audience.
+
+## Services/Products
+- פיצה קלאסית מוצרלה ובזיליקום - 25 שקל
+- פיצה פולנטה - רוטב טירס, גבינת מוצרלה, פטריות טריות, דבש ושמן קמין
+- הממלכה של שוריק - פיצה עם גבינת מוצרלה, חצילים כלואים ואננס
+- פיצה עם פלפלים כלואים
+
+## Target Audience
+- אוהבי אוכל צעירים בטיקטוק
+- משפחות מקומיות
+- סטודנטים באוניברסיטה
+
+## Industry
+Restaurant
+
+---
+
+# Machine-readable feeds
+
+- Sitemap (XML): https://-42d8c26b.zappy5.app/sitemap.xml
+- Robots: https://-42d8c26b.zappy5.app/robots.txt
+- Flattened page text (for LLMs): https://-42d8c26b.zappy5.app/llms-full.txt
